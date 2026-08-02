@@ -85,18 +85,18 @@ Metro rail operators generate large volumes of transactional data through ticket
 metro-transit-analytics/
 ├── README.md
 ├── LICENSE
-├── assets/                 # Screenshots used in this README
-├── sql/                    # All .sql scripts (schema, constraints, analysis queries)
-│   ├── 01_schema.sql
-│   ├── 02_constraints.sql
-│   └── 03_analysis_queries.sql
-├── powerbi/                 # .pbix file (and/or a link if too large for GitHub)
+├── assets/
+│   ├── dashboard-overview.png
+│   ├── dashboard-filtered.png
+│   ├── er-diagram.jpg
+│   └── power-bi-model-view.png
+├── sql/
+│   └── metro_transit_full.sql
+├── powerbi/
 │   └── Metro_Transit_Analytics.pbix
-├── docs/                     # Full written report + original assignment
-│   ├── Metro_Transit_Analytics_Report.pdf
-│   └── project-brief.pdf     # Original schema, seed data & 34 practice questions
-└── data/                     # Sample/simulated dataset (CSV exports), if shareable
-```
+└── docs/
+    ├── Metro_Transit_Analytics_Report.pdf
+    └── project-brief.pdf
 
 ## Database Design
 
@@ -118,8 +118,7 @@ ORDER BY total_revenue DESC;
 
 The project also demonstrates window functions (`RANK()`, `DENSE_RANK()`, `LAG()`, `LEAD()`), a running total using `SUM() OVER`, CTEs, a reusable SQL `VIEW`, composite indexing, and transaction testing with `START TRANSACTION` / `ROLLBACK`.
 
-See [`sql/03_analysis_queries.sql`](sql/03_analysis_queries.sql) for the complete set of queries.
-
+See [`sql/metro_transit_full.sql`](sql/metro_transit_full.sql) for the complete set of queries.
 ## Power BI Data Model
 
 ![Power BI Model View](assets/power-bi-model-view.png)

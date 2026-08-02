@@ -80,24 +80,23 @@ Metro rail operators generate large volumes of transactional data through ticket
 ![ER Diagram](assets/er-diagram.jpg)
 
 ## Repository Structure
-
 ```
 metro-transit-analytics/
 ├── README.md
 ├── LICENSE
 ├── assets/
-│   ├── dashboard-overview.png
-│   ├── dashboard-filtered.png
-│   ├── er-diagram.jpg
-│   └── power-bi-model-view.png
+│ ├── dashboard-overview.png
+│ ├── dashboard-filtered.png
+│ ├── er-diagram.jpg
+│ └── power-bi-model-view.png
 ├── sql/
-│   └── metro_transit_full.sql
+│ └── metro_transit_full.sql
 ├── powerbi/
-│   └── Metro_Transit_Analytics.pbix
+│ └── Metro_Transit_Analytics.pbix
 └── docs/
-    ├── Metro_Transit_Analytics_Report.pdf
-    └── project-brief.pdf
-
+├── Metro_Transit_Analytics_Report.pdf
+└── project-brief.pdf
+```
 ## Database Design
 
 The schema follows Third Normal Form (3NF): passenger, station and train attributes are stored once in their own tables, and `TicketBookings` stores only foreign keys plus transaction-specific attributes (fare, seat class, booking date, travel time).
@@ -119,6 +118,7 @@ ORDER BY total_revenue DESC;
 The project also demonstrates window functions (`RANK()`, `DENSE_RANK()`, `LAG()`, `LEAD()`), a running total using `SUM() OVER`, CTEs, a reusable SQL `VIEW`, composite indexing, and transaction testing with `START TRANSACTION` / `ROLLBACK`.
 
 See [`sql/metro_transit_full.sql`](sql/metro_transit_full.sql) for the complete set of queries.
+
 ## Power BI Data Model
 
 ![Power BI Model View](assets/power-bi-model-view.png)

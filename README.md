@@ -170,7 +170,7 @@ Total Trains = DISTINCTCOUNT('Trains'[train_id])
 ## Author
 
 **Soumyaranjan Das**
-[LinkedIn](#) • [Portfolio](#) • [Email](#)
+[LinkedIn](https://www.linkedin.com/in/soumyaranjan-das-660a1140b) • [GitHub](https://github.com/Soumya0006) • [Email](mailto:sd5916111@gmail.com)
 
 ---
 
